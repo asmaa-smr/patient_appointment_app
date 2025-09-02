@@ -1,0 +1,44 @@
+name: patient_appointment_app
+description: Patient Appointment App (offline-first)
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  provider: ^6.0.5
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  uuid: ^3.0.7
+  intl: ^0.18.0
+  flutter_local_notifications: ^17.0.0
+  path_provider: ^2.0.16
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  build_runner: ^2.4.6
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/seed/seed_doctors.json
+    - assets/images/app_logo.png
+    - assets/images/calendar.png
+    - assets/images/doc1.jpg
+    - assets/images/doc2.jpg
+    - assets/images/doc3.png
+    - assets/images/doctor_placeholder.png
+    - assets/images/search.png
+    - assets/images/onboarding1.jpg
+    - assets/images/onboarding2.jpg
+    - assets/images/onboarding3.jpg
+

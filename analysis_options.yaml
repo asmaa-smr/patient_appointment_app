@@ -1,0 +1,41 @@
+# analysis_options.yaml
+# ----------------------------------------
+# This file controls how Dart analyzes your project.
+# It tells the analyzer which rules to check in your code.
+# The goal is to keep your code clean, but not too strict
+# so beginners can still work comfortably.
+
+# We start by including Flutter's recommended lint rules.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  # Here you can tell the analyzer to ignore some folders.
+  exclude:
+    - build/**        # auto-generated files
+    - lib/generated/** # any generated code (if exists)
+    - test/**         # you can exclude tests if you don’t want warnings there
+
+linter:
+  rules:
+    # Below are some rules we keep or disable for simplicity.
+    # true = enabled, false = disabled
+
+    # Allow using print() for debugging (students need it).
+    avoid_print: false
+
+    # Allow creating widgets without "const" everywhere.
+    prefer_const_constructors: false
+
+    # Allow repeating arguments with default values (less strict).
+    avoid_redundant_argument_values: false
+
+    # Allow unused local variables (helpful when learning).
+    unused_local_variable: false
+
+    # Allow empty constructors or methods (easier to start coding).
+    unnecessary_constructor_name: false
+
+    # Keep important rules on (to keep code readable).
+    prefer_final_fields: true
+    unnecessary_this: true
+    always_declare_return_types: true
